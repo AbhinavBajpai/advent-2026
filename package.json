@@ -1,0 +1,17 @@
+{
+  "name": "2024",
+  "packageManager": "yarn@3.6.1",
+  "scripts": {
+    "watch": "tsc -w",
+    "start": "sh -c 'node build/${0}.js'"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsc": "^2.0.4",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "dev": "^0.1.5",
+    "fs": "^0.0.1-security"
+  }
+}
