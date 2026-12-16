@@ -12,3 +12,5 @@
 node_modules/
 build/
 .yarn/cache/
+outputs/3_2026-12-16.txt
+.DS_Store
